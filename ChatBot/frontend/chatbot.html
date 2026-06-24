@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>ChatBot</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="chat">
+
+        <h2>Assistente Virtual</h2>
+
+        <div id="mensagens">
+
+            <div class="mensagem-bot">
+                <strong>Bot:</strong> Olá! Como posso ajudar você hoje?
+            </div>
+
+        </div>
+
+        <div class="linha-envio">
+
+            <input
+                type="text"
+                id="mensagem"
+                placeholder="Digite sua mensagem..."
+            >
+
+            <button onclick="enviarMensagem()">
+                Enviar
+            </button>
+
+        </div>
+
+        <button
+            style="margin-top:15px;"
+            onclick="logout()"
+        >
+            Sair
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
